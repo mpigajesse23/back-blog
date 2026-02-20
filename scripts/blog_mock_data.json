@@ -1,0 +1,295 @@
+{
+  "authors": [
+    {
+      "name": "Dr. Amina Diallo",
+      "email": "a.diallo@a-ct.ma",
+      "bio": "Experte en Intelligence Artificielle et Machine Learning avec 15 ans d'expérience",
+      "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400",
+      "role": "Lead AI Architect"
+    },
+    {
+      "name": "Jean-Pierre Kouassi",
+      "email": "jp.kouassi@a-ct.ma",
+      "bio": "Spécialiste en développement Full-Stack et architectures cloud",
+      "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400",
+      "role": "Senior Full-Stack Developer"
+    },
+    {
+      "name": "Fatima El Mansouri",
+      "email": "f.elmansouri@a-ct.ma",
+      "bio": "Architecte SIG et expert en cartographie numérique",
+      "avatar": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=400",
+      "role": "GIS Architect"
+    },
+    {
+      "name": "Emmanuel Nkrumah",
+      "email": "e.nkrumah@a-ct.ma",
+      "bio": "Expert en cybersécurité et blockchain",
+      "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400",
+      "role": "Security Engineer"
+    },
+    {
+      "name": "Sarah Mbaye",
+      "email": "s.mbaye@a-ct.ma",
+      "bio": "Spécialiste en développement mobile et UX/UI design",
+      "avatar": "https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?w=400",
+      "role": "Mobile & UX Lead"
+    },
+    {
+      "name": "Karim Abdallah",
+      "email": "k.abdallah@a-ct.ma",
+      "bio": "DevOps Engineer et expert en infrastructure cloud",
+      "avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400",
+      "role": "DevOps Engineer"
+    }
+  ],
+  "categories": [
+    "IA",
+    "E-commerce",
+    "SIG",
+    "Média",
+    "FinTech",
+    "AgriTech",
+    "Sécurité",
+    "Mobile",
+    "Cloud"
+  ],
+  "tags": [
+    "Python",
+    "Django",
+    "Wagtail",
+    "React",
+    "Next.js",
+    "TypeScript",
+    "PostgreSQL",
+    "Machine Learning",
+    "NLP",
+    "Computer Vision",
+    "Flutter",
+    "React Native",
+    "Docker",
+    "Kubernetes",
+    "AWS",
+    "Azure",
+    "Blockchain",
+    "IoT",
+    "Redis",
+    "GraphQL",
+    "REST API",
+    "TensorFlow",
+    "PyTorch"
+  ],
+  "posts": [
+    {
+      "title": "CODRescue : La tech au service de l'urgence médicale",
+      "slug": "codrescue-tech-urgence-medicale",
+      "excerpt": "Découvrez comment notre application mobile révolutionne la gestion des urgences médicales en RDC avec géolocalisation en temps réel et coordination des secours.",
+      "content": "<h2>Une révolution dans la gestion des urgences</h2><p>CODRescue est né d'un constat simple : en situation d'urgence médicale, chaque seconde compte. Notre application mobile connecte instantanément les victimes aux services de secours les plus proches.</p><h3>Fonctionnalités clés</h3><ul><li>Géolocalisation précise en temps réel</li><li>Alerte automatique aux services d'urgence</li><li>Coordination multi-acteurs (ambulances, hôpitaux, pompiers)</li><li>Historique médical sécurisé</li><li>Support multilingue (Français, Lingala, Swahili)</li></ul><h3>Stack Technique</h3><p>Développée avec Flutter pour une expérience native sur iOS et Android, l'application utilise Firebase pour le temps réel et PostgreSQL pour les données critiques. Le backend Django assure la robustesse et la sécurité.</p><h3>Impact social</h3><p>Déployée dans 3 provinces de la RDC, CODRescue a déjà permis de sauver des dizaines de vies en réduisant le temps de réponse de 40% en moyenne.</p>",
+      "author_email": "s.mbaye@a-ct.ma",
+      "category": "Mobile",
+      "tags": ["Flutter", "Django", "PostgreSQL", "Firebase", "IoT"],
+      "featured_image": "https://images.unsplash.com/photo-1571772996211-2f02c9727629?w=1200",
+      "gallery_images": [
+        "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=800",
+        "https://images.unsplash.com/photo-1516549655169-df83a0774514?w=800"
+      ],
+      "reading_time": 8,
+      "published_date": "2025-01-15",
+      "is_featured": true,
+      "views": 1247,
+      "likes": 89
+    },
+    {
+      "title": "Système RAG Multi-Sources : L'IA qui comprend vos documents",
+      "slug": "systeme-rag-multi-sources-ia-documents",
+      "excerpt": "Notre système RAG révolutionnaire permet d'interroger simultanément plusieurs sources de documents avec une précision inégalée grâce au NLP avancé.",
+      "content": "<h2>L'ère de l'intelligence documentaire</h2><p>Le Retrieval-Augmented Generation (RAG) représente l'avenir de la gestion documentaire. Notre système va au-delà en permettant l'interrogation intelligente de multiples sources simultanément.</p><h3>Architecture innovante</h3><p>Le système repose sur une architecture en microservices :</p><ul><li>Ingestion multi-formats (PDF, Word, Excel, images)</li><li>Embeddings vectoriels avec des modèles de langage pré-entraînés</li><li>Base vectorielle distribuée (Pinecone/Weaviate)</li><li>Génération contextuelle avec GPT-4</li></ul><h3>Cas d'usage</h3><p>De la recherche juridique à l'analyse de rapports financiers, notre RAG s'adapte à tous les domaines nécessitant une compréhension fine de documents complexes.</p><h3>Performances</h3><p>Temps de réponse moyen : 2.3s pour des corpus de 10,000+ documents. Précision de récupération : 94.7%.</p>",
+      "author_email": "a.diallo@a-ct.ma",
+      "category": "IA",
+      "tags": ["Machine Learning", "NLP", "Python", "TensorFlow", "RAG"],
+      "featured_image": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=1200",
+      "gallery_images": [
+        "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?w=800"
+      ],
+      "reading_time": 10,
+      "published_date": "2025-01-20",
+      "is_featured": true,
+      "views": 2341,
+      "likes": 156
+    },
+    {
+      "title": "GAM (Génies Afrique Médias) : Plateforme média nouvelle génération",
+      "slug": "gam-genies-afrique-medias-plateforme",
+      "excerpt": "GAM transforme la distribution de contenu média en Afrique avec une plateforme scalable et performante basée sur les technologies cloud modernes.",
+      "content": "<h2>Réinventer la distribution média</h2><p>Génies Afrique Médias (GAM) est une plateforme complète de gestion et distribution de contenu multimédia conçue pour les besoins spécifiques du continent africain.</p><h3>Fonctionnalités principales</h3><ul><li>Streaming vidéo adaptatif (HLS/DASH)</li><li>CDN optimisé pour l'Afrique</li><li>Monétisation flexible (abonnements, pay-per-view, publicité)</li><li>CMS headless pour la gestion de contenu</li><li>Analytics avancés en temps réel</li></ul><h3>Infrastructure technique</h3><p>Construite sur AWS avec CloudFront pour la distribution, la plateforme utilise Next.js pour le frontend et Django pour le backend. Redis assure la mise en cache et RabbitMQ gère les tâches asynchrones.</p><h3>Scalabilité</h3><p>Architecture serverless capable de gérer 100,000+ viewers simultanés avec une latence moyenne de 150ms.</p>",
+      "author_email": "jp.kouassi@a-ct.ma",
+      "category": "Média",
+      "tags": ["Next.js", "Django", "AWS", "Redis", "Streaming"],
+      "featured_image": "https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=1200",
+      "gallery_images": [
+        "https://images.unsplash.com/photo-1551817958-d9d86fb29431?w=800",
+        "https://images.unsplash.com/photo-1598899134739-24c46f58b8c0?w=800"
+      ],
+      "reading_time": 12,
+      "published_date": "2025-01-25",
+      "is_featured": true,
+      "views": 1876,
+      "likes": 132
+    },
+    {
+      "title": "GreenSIG : SIG écologique pour un avenir durable",
+      "slug": "greensig-sig-ecologique-durable",
+      "excerpt": "Notre solution SIG révolutionnaire aide les organisations à cartographier et gérer leurs initiatives environnementales avec précision et efficacité.",
+      "content": "<h2>Cartographier l'écologie</h2><p>GreenSIG combine la puissance des Systèmes d'Information Géographique avec l'analyse environnementale pour offrir une vision complète des enjeux écologiques.</p><h3>Capacités SIG</h3><ul><li>Cartographie multi-couches (végétation, pollution, biodiversité)</li><li>Analyse spatiale avancée</li><li>Modélisation prédictive des impacts environnementaux</li><li>Intégration satellite (Sentinel, Landsat)</li><li>Visualisation 3D du terrain</li></ul><h3>Technologies</h3><p>Basé sur PostGIS pour le stockage spatial, Leaflet/MapLibre pour la visualisation, et Python (GeoPandas, Rasterio) pour l'analyse. Le tout packagé dans une interface React moderne.</p><h3>Applications</h3><p>De la gestion forestière à l'urbanisme durable, GreenSIG s'adapte à tous les projets environnementaux.</p>",
+      "author_email": "f.elmansouri@a-ct.ma",
+      "category": "SIG",
+      "tags": ["PostGIS", "Python", "React", "Geospatial", "Environment"],
+      "featured_image": "https://images.unsplash.com/photo-1569163139394-de4798aa62b6?w=1200",
+      "gallery_images": [
+        "https://images.unsplash.com/photo-1511884642898-4c92249e20b6?w=800"
+      ],
+      "reading_time": 9,
+      "published_date": "2025-02-01",
+      "is_featured": false,
+      "views": 987,
+      "likes": 74
+    },
+    {
+      "title": "L'IA dans l'E-commerce : Transformer l'expérience client",
+      "slug": "ia-ecommerce-experience-client",
+      "excerpt": "Découvrez comment l'intelligence artificielle révolutionne le e-commerce avec la personnalisation, les recommandations intelligentes et l'analyse prédictive.",
+      "content": "<h2>L'e-commerce intelligent</h2><p>L'intégration de l'IA dans les plateformes e-commerce n'est plus une option mais une nécessité pour rester compétitif.</p><h3>Cas d'usage IA</h3><ul><li>Recommandations de produits personnalisées</li><li>Chatbots intelligents pour le support client</li><li>Analyse prédictive des tendances</li><li>Optimisation dynamique des prix</li><li>Détection de fraude en temps réel</li></ul><h3>Notre approche</h3><p>Nous implémentons des modèles de Machine Learning sur mesure qui s'intègrent harmonieusement avec vos systèmes existants. De TensorFlow pour le deep learning à scikit-learn pour les algorithmes classiques.</p><h3>ROI mesurable</h3><p>Nos clients observent en moyenne une augmentation de 35% du taux de conversion et une réduction de 50% du taux d'abandon de panier.</p>",
+      "author_email": "a.diallo@a-ct.ma",
+      "category": "E-commerce",
+      "tags": ["Machine Learning", "Python", "TensorFlow", "E-commerce", "AI"],
+      "featured_image": "https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=1200",
+      "gallery_images": [],
+      "reading_time": 7,
+      "published_date": "2025-02-05",
+      "is_featured": false,
+      "views": 1543,
+      "likes": 98
+    },
+    {
+      "title": "Blockchain en Afrique : Révolution FinTech en marche",
+      "slug": "blockchain-afrique-revolution-fintech",
+      "excerpt": "La blockchain transforme les services financiers en Afrique. Exploration des opportunités, défis et cas d'usage concrets.",
+      "content": "<h2>La révolution blockchain</h2><p>La technologie blockchain offre des opportunités uniques pour l'Afrique, notamment dans les paiements transfrontaliers et l'inclusion financière.</p><h3>Applications FinTech</h3><ul><li>Transferts d'argent instantanés et peu coûteux</li><li>Micro-crédit décentralisé</li><li>Assurance paramétrique pour l'agriculture</li><li>Identité numérique sécurisée</li><li>Tokenisation d'actifs</li></ul><h3>Notre expertise</h3><p>Nous développons des solutions blockchain sur Ethereum, Polygon et Hyperledger Fabric selon les besoins. Smart contracts en Solidity, intégration Web3, et wallets personnalisés.</p><h3>Impact social</h3><p>La blockchain peut réduire les coûts de transaction de 80% et inclure les 57% d'Africains non bancarisés dans l'économie formelle.</p>",
+      "author_email": "e.nkrumah@a-ct.ma",
+      "category": "FinTech",
+      "tags": ["Blockchain", "Ethereum", "Solidity", "Web3", "FinTech"],
+      "featured_image": "https://images.unsplash.com/photo-1639762681485-074b7f938ba0?w=1200",
+      "gallery_images": [
+        "https://images.unsplash.com/photo-1621504450181-5d356f61d307?w=800"
+      ],
+      "reading_time": 11,
+      "published_date": "2025-02-08",
+      "is_featured": false,
+      "views": 2109,
+      "likes": 187
+    },
+    {
+      "title": "IoT et Agriculture : L'AgriTech intelligente",
+      "slug": "iot-agriculture-agritech-intelligente",
+      "excerpt": "Comment l'Internet des Objets transforme l'agriculture africaine avec des solutions de monitoring intelligent et d'optimisation des ressources.",
+      "content": "<h2>L'agriculture connectée</h2><p>L'IoT révolutionne l'agriculture en permettant un monitoring précis et une gestion optimisée des ressources.</p><h3>Solutions IoT</h3><ul><li>Capteurs de sol (humidité, pH, nutriments)</li><li>Stations météo connectées</li><li>Irrigation intelligente automatisée</li><li>Surveillance par drones</li><li>Traçabilité de la chaîne de production</li></ul><h3>Stack technologique</h3><p>Microcontrôleurs (Arduino, ESP32), protocoles LoRaWAN pour la communication longue distance, MQTT pour la messagerie, et plateforme de visualisation React + Django.</p><h3>Résultats</h3><p>Économie d'eau jusqu'à 40%, augmentation des rendements de 25%, et réduction des intrants chimiques de 30%.</p>",
+      "author_email": "jp.kouassi@a-ct.ma",
+      "category": "AgriTech",
+      "tags": ["IoT", "Python", "Django", "Agriculture", "Sensors"],
+      "featured_image": "https://images.unsplash.com/photo-1625246333195-78d9c38ad449?w=1200",
+      "gallery_images": [],
+      "reading_time": 8,
+      "published_date": "2025-02-10",
+      "is_featured": false,
+      "views": 876,
+      "likes": 65
+    },
+    {
+      "title": "Cybersécurité : Protéger les données dans le cloud",
+      "slug": "cybersecurite-proteger-donnees-cloud",
+      "excerpt": "Guide complet des meilleures pratiques de sécurité pour protéger vos applications et données dans les environnements cloud modernes.",
+      "content": "<h2>La sécurité avant tout</h2><p>Avec la migration massive vers le cloud, la cybersécurité devient plus critique que jamais.</p><h3>Stratégies de sécurité</h3><ul><li>Architecture Zero Trust</li><li>Chiffrement end-to-end</li><li>Gestion des identités et accès (IAM)</li><li>Monitoring et détection d'intrusions</li><li>Conformité RGPD et standards internationaux</li></ul><h3>Outils et technologies</h3><p>De AWS Security Hub à Azure Sentinel, en passant par des solutions open-source comme Wazuh et OSSEC. Automatisation de la sécurité avec Terraform et Ansible.</p><h3>Notre approche</h3><p>Audits de sécurité, pen-testing, formation des équipes, et mise en place de processus DevSecOps pour une sécurité intégrée dès la conception.</p>",
+      "author_email": "e.nkrumah@a-ct.ma",
+      "category": "Sécurité",
+      "tags": ["Security", "Cloud", "AWS", "Azure", "DevSecOps"],
+      "featured_image": "https://images.unsplash.com/photo-1563986768609-322da13575f3?w=1200",
+      "gallery_images": [
+        "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=800"
+      ],
+      "reading_time": 10,
+      "published_date": "2025-02-12",
+      "is_featured": false,
+      "views": 1432,
+      "likes": 112
+    },
+    {
+      "title": "Flutter vs React Native : Quel framework choisir en 2025 ?",
+      "slug": "flutter-react-native-comparaison-2025",
+      "excerpt": "Analyse approfondie des deux frameworks mobiles leaders. Performance, écosystème, courbe d'apprentissage : tous les critères pour faire le bon choix.",
+      "content": "<h2>Le débat du développement mobile</h2><p>Flutter et React Native dominent le développement mobile cross-platform. Mais lequel choisir pour votre projet ?</p><h3>Flutter : Les avantages</h3><ul><li>Performance native (compilation en code machine)</li><li>UI cohérente sur toutes les plateformes</li><li>Hot reload ultra-rapide</li><li>Dart : langage moderne et performant</li></ul><h3>React Native : Les atouts</h3><ul><li>Écosystème JavaScript massive</li><li>Composants natifs réels</li><li>Communauté plus large</li><li>Intégration facile avec web React</li></ul><h3>Notre recommandation</h3><p>Flutter pour les apps nécessitant haute performance et UI complexe. React Native pour les équipes JavaScript expérimentées et projets avec forte composante web.</p>",
+      "author_email": "s.mbaye@a-ct.ma",
+      "category": "Mobile",
+      "tags": ["Flutter", "React Native", "Mobile", "Development", "Comparison"],
+      "featured_image": "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=1200",
+      "gallery_images": [],
+      "reading_time": 9,
+      "published_date": "2025-02-14",
+      "is_featured": false,
+      "views": 3210,
+      "likes": 234
+    },
+    {
+      "title": "Big Data Analytics : Exploiter la puissance des données",
+      "slug": "big-data-analytics-puissance-donnees",
+      "excerpt": "Comment transformer vos montagnes de données en insights actionnables grâce aux technologies Big Data modernes et au Machine Learning.",
+      "content": "<h2>L'ère du data-driven</h2><p>Les organisations génèrent des téraoctets de données chaque jour. Le défi n'est plus de collecter, mais d'analyser et d'exploiter efficacement.</p><h3>Stack Big Data</h3><ul><li>Ingestion : Apache Kafka, Kinesis</li><li>Stockage : Hadoop HDFS, S3</li><li>Processing : Spark, Flink</li><li>Analyse : Python (Pandas, NumPy), R</li><li>Visualisation : Tableau, PowerBI, Grafana</li></ul><h3>Cas d'usage</h3><p>De l'analyse comportementale clients à la maintenance prédictive, en passant par la détection de fraude et l'optimisation de supply chain.</p><h3>Notre méthodologie</h3><p>Nous accompagnons de la définition des KPIs à la mise en production de dashboards temps réel, en passant par le design de pipelines de données robustes.</p>",
+      "author_email": "a.diallo@a-ct.ma",
+      "category": "IA",
+      "tags": ["Big Data", "Python", "Spark", "Analytics", "Machine Learning"],
+      "featured_image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1200",
+      "gallery_images": [
+        "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800"
+      ],
+      "reading_time": 11,
+      "published_date": "2025-02-16",
+      "is_featured": false,
+      "views": 1765,
+      "likes": 143
+    },
+    {
+      "title": "Cloud Computing : AWS vs Azure vs Google Cloud",
+      "slug": "cloud-computing-aws-azure-google-cloud",
+      "excerpt": "Comparatif détaillé des trois géants du cloud. Services, pricing, performance : tout ce qu'il faut savoir pour choisir votre provider.",
+      "content": "<h2>Choisir son cloud provider</h2><p>AWS, Azure et Google Cloud Platform offrent des services similaires mais avec des différences importantes.</p><h3>AWS : Le pionnier</h3><ul><li>Le plus large catalogue de services (200+)</li><li>Écosystème mature et riche documentation</li><li>Prix compétitifs avec réservations</li><li>Meilleur pour : startups, e-commerce</li></ul><h3>Azure : L'entreprise</h3><ul><li>Intégration parfaite avec Microsoft</li><li>Hybride cloud excellence</li><li>Compliance et certifications</li><li>Meilleur pour : grandes entreprises, .NET</li></ul><h3>Google Cloud : L'innovateur</h3><ul><li>IA/ML de pointe (Vertex AI)</li><li>Data analytics supérieur (BigQuery)</li><li>Réseau global ultra-performant</li><li>Meilleur pour : data science, AI/ML</li></ul><h3>Notre expertise multi-cloud</h3><p>Nous concevons des architectures cloud optimisées quel que soit le provider, avec possibilité de stratégies multi-cloud.</p>",
+      "author_email": "k.abdallah@a-ct.ma",
+      "category": "Cloud",
+      "tags": ["AWS", "Azure", "Google Cloud", "Cloud", "Infrastructure"],
+      "featured_image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=1200",
+      "gallery_images": [],
+      "reading_time": 12,
+      "published_date": "2025-02-18",
+      "is_featured": false,
+      "views": 2543,
+      "likes": 198
+    },
+    {
+      "title": "DevOps : Culture et outils pour l'agilité",
+      "slug": "devops-culture-outils-agilite",
+      "excerpt": "Introduction au DevOps : philosophie, pratiques, et outils essentiels pour accélérer vos cycles de développement tout en maintenant la qualité.",
+      "content": "<h2>La révolution DevOps</h2><p>DevOps n'est pas juste un ensemble d'outils, c'est avant tout une culture de collaboration entre développement et opérations.</p><h3>Principes fondamentaux</h3><ul><li>Automatisation maximale</li><li>Intégration et déploiement continus (CI/CD)</li><li>Infrastructure as Code (IaC)</li><li>Monitoring et feedback loops</li><li>Culture de l'amélioration continue</li></ul><h3>Stack DevOps moderne</h3><p>Git/GitHub, Jenkins/GitLab CI, Docker, Kubernetes, Terraform, Ansible, Prometheus, Grafana. Chaque outil a sa place dans la chaîne de valeur.</p><h3>Bénéfices mesurables</h3><p>Nos clients réduisent leur time-to-market de 60%, diminuent les incidents de 45%, et augmentent la fréquence de déploiement de 10x.</p><h3>Notre accompagnement</h3><p>De la sensibilisation à la mise en place complète de pipelines CI/CD, nous transformons vos processus pour plus d'agilité et de fiabilité.</p>",
+      "author_email": "k.abdallah@a-ct.ma",
+      "category": "Cloud",
+      "tags": ["DevOps", "Docker", "Kubernetes", "CI/CD", "Terraform"],
+      "featured_image": "https://images.unsplash.com/photo-1618401479427-c8ef9465fbe1?w=1200",
+      "gallery_images": [
+        "https://images.unsplash.com/photo-1667372393119-3d4c48d07fc9?w=800",
+        "https://images.unsplash.com/photo-1667372335879-5be98649e2f5?w=800"
+      ],
+      "reading_time": 13,
+      "published_date": "2025-02-19",
+      "is_featured": false,
+      "views": 1987,
+      "likes": 167
+    }
+  ]
+}

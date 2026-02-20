@@ -1,0 +1,38 @@
+# ========================================
+# ACT Blog Backend - Requirements
+# ========================================
+
+# Core Framework
+Django>=4.2,<5.0
+wagtail>=6.5
+
+# Database
+psycopg2-binary>=2.9
+dj-database-url>=2.1
+
+# API
+djangorestframework>=3.14
+django-cors-headers>=4.3
+
+# Image Storage
+cloudinary>=1.36
+django-cloudinary-storage>=0.3
+
+# Utilities
+python-dotenv>=1.0
+Pillow>=10.0
+
+# Markdown Support (optionnel)
+wagtail-markdown>=0.11
+
+# Development Tools
+django-extensions>=3.2
+
+# Production Server
+gunicorn>=21.2
+
+# Cache (optionnel)
+django-redis>=5.4
+
+# Search (optionnel - Elasticsearch)
+# wagtail-elasticsearch>=4.0

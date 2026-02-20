@@ -1,0 +1,96 @@
+# Backend Wagtail CMS - .gitignore
+# À copier dans back-blog/.gitignore
+
+# Python
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Django
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+/media
+/staticfiles
+/static
+
+# Wagtail
+wagtail_cache/
+
+# Environment variables
+.env
+.env.local
+.env.production
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Pytest
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Cloudinary (ne pas commit les credentials)
+cloudinary_python.txt
+
+# Database
+*.sqlite3
+*.db
+
+# Migrations (optionnel - décommenter si nécessaire)
+# */migrations/*.py
+# !*/migrations/__init__.py
+
+# Node modules (si utilisation de npm pour frontend assets)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Compiled files
+*.pyc
+__pycache__/
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Backup files
+*.bak
+*.backup
+
+# Temporary files
+*.tmp
+tmp/
+temp/
